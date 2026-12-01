@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "[\"Acacia\",\"amenidades\",\"Porteria\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "3e62b8ac94e08d35713fc51be8540f70ebb1910c04aaeb9d2d88361b2f004a5f",
+      "outputSize": 210596,
+      "outputMtime": 1796083253055.2527
+    },
+    "[\"Acacia\",\"amenidades\",\"Comunal\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "6430ebc80c287c4ac2050ef07cc2834511b8de2fafcc34187b3761dbc7fe052f",
+      "outputSize": 158423,
+      "outputMtime": 1796083253583.159
+    },
+    "[\"Acacia\",\"amenidades\",\"ParqueInfantil\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "0f7021d0345ac3ca28ac66dc902cdc510858a03cb0e5de6ebae825eab513343b",
+      "outputSize": 291811,
+      "outputMtime": 1796083254217.8772
+    },
+    "[\"Acacia\",\"amenidades\",\"Piscina1\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "bb1bf293ec191e84e4477706b0daef19bde4528a7ca2e252456c841d31c46cb9",
+      "outputSize": 179198,
+      "outputMtime": 1796083254761.768
+    }
+  }
+}
